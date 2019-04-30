@@ -25,7 +25,7 @@ _ Les fiches produits devront posséder un titre, une description, un prix et pl
 
 Le client souhaite également un compte utilisateur afin de :
 
-	_ Pouvoir mettre en avant les produits de son choix.
+_ Pouvoir mettre en avant les produits de son choix.
 _ Pouvoir mettre en ligne des nouveaux produits.
 _ Modifier les produits (les retirer de la vente ou les supprimer).
 
